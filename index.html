@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>App Dexon: Merge Escape, Clay Icon Pack and more for Android</title>
+  <meta name="description" content="App Dexon is an independent Android studio. Play a few levels of Merge Escape in your browser and see Clay Icon Pack, 12,000+ clay icons for your home screen.">
+  <meta name="theme-color" content="#04091C">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="App Dexon">
+  <meta property="og:description" content="Merge Escape, Clay Icon Pack and more for Android.">
+  <meta property="og:image" content="https://thealphaapp.github.io/assets/og.png">
+  <meta property="og:url" content="https://thealphaapp.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="merge-escape.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="logo" href="./"><img src="assets/logo-on-dark.svg" alt="App Dexon" width="172" height="26"></a>
+      <nav aria-label="Main">
+        <a href="#merge-escape">Merge Escape</a>
+        <a href="#clay">Clay Icon Pack</a>
+        <a class="wide-only" href="#more">More apps</a>
+        <a class="wide-only" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="wrap">
+        <h1 id="intro-title">A puzzle to get stuck on. <br>Icons to make your phone yours.</h1>
+        <p>App Dexon is an independent studio making games and apps for Android. These two are out now.</p>
+      </div>
+      <div class="slash">
+        <a class="slash-side slash-game" href="#merge-escape" aria-label="Merge Escape, a sliding number puzzle">
+          <span class="poster-board" aria-hidden="true">
+            <i></i><i></i><i class="p2">4</i><i></i><i></i>
+            <i></i><i class="p1">2</i><i class="w"></i><i class="p3">8</i><i></i>
+            <i class="l"></i><i class="l"></i><i class="l"></i><i class="l p4">16</i><i class="l"></i>
+            <i class="w"></i><i></i><i class="p1">2</i><i></i><i class="w"></i>
+          </span>
+        </a>
+        <a class="slash-side slash-clay" href="#clay" aria-label="Clay Icon Pack, 3D clay icons">
+          <img class="c-phone" src="assets/clay/phone-512.webp" alt="" width="512" height="512">
+          <img class="c-clock" src="assets/clay/clock-512.webp" alt="" width="512" height="512">
+          <img class="c-camera" src="assets/clay/camera-512.webp" alt="" width="512" height="512">
+        </a>
+      </div>
+      <div class="wrap slash-names">
+        <p><a href="#merge-escape">Merge Escape</a> Number puzzle. Free, with ads.</p>
+        <p><a href="#clay">Clay Icon Pack</a> 12,000+ icons and 30 wallpapers.</p>
+      </div>
+    </section>
+
+    <section id="merge-escape" class="merge" aria-labelledby="merge-title">
+      <div id="board-demo" class="board-demo">
+        <noscript><img src="assets/shots/me-level2.jpg" alt="Level 2 of Merge Escape" width="540" height="960"></noscript>
+        <div class="board-live">
+          <div class="board-top"><span class="board-moves">0 moves</span><strong class="board-goal">Exit with 8</strong></div>
+          <div class="board"><div class="board-grid" role="group" aria-label="Merge Escape board, 5 by 5. The exit is on the right of row 3."></div><span class="board-exit" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+          <p class="board-status" role="status"></p>
+          <div class="board-actions">
+            <button type="button" data-do="restart">Restart</button>
+            <button type="button" data-do="undo">Undo</button>
+            <button type="button" data-do="hint">Hint</button>
+          </div>
+          <div class="board-levels" role="group" aria-label="Level">
+            <span>Level</span>
+            <button type="button" data-level="2">2</button>
+            <button type="button" data-level="8">8</button>
+            <button type="button" data-level="12">12</button>
+            <button type="button" data-level="23">23</button>
+            <button type="button" data-level="35">35</button>
+          </div>
+          <div class="board-themes" role="group" aria-label="Theme">
+            <button type="button" data-theme="Fruit Pop" aria-pressed="true" style="--a:#FFE1BC;--b:#F47349">Fruit Pop</button>
+            <button type="button" data-theme="Midnight Pop" aria-pressed="false" style="--a:#28151F;--b:#C94C44">Midnight Pop</button>
+            <button type="button" data-theme="Matcha" aria-pressed="false" style="--a:#D8EBAA;--b:#74A04D">Matcha</button>
+            <button type="button" data-theme="Pocket Arcade" aria-pressed="false" style="--a:#42071C;--b:#FF794C">Pocket Arcade</button>
+            <button type="button" data-theme="Grape Soda" aria-pressed="false" style="--a:#E7BAF3;--b:#CB65CE">Grape Soda</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="merge-copy">
+        <img src="assets/apps/mergeescape.png" alt="" width="72" height="72">
+        <h2 id="merge-title">Merge Escape</h2>
+        <p class="lead">Go on, try it. That's the real board, with five levels straight from the game.</p>
+        <p>Drag a tile and it slides until something stops it. Two equal tiles merge into one. Get everything down to a single number, then send it out through the exit on the right.</p>
+        <p>Level 2 takes three moves. Level 23 takes eleven.</p>
+        <p>The full game has 1,000 hand-picked levels, with undo, hints and more themes than the ones here.</p>
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.appdexon.mergeescape" target="_blank" rel="noopener">Get Merge Escape on Google Play</a>
+        <p class="small">Free with ads. Rated 3+. Android 8.0 or newer.</p>
+      </div>
+    </section>
+
+    <section id="clay" class="clay" aria-labelledby="clay-title">
+      <div class="wrap clay-top">
+        <div class="clay-copy">
+          <img src="assets/apps/clayiconpack.png" alt="" width="72" height="72">
+          <h2 id="clay-title">Clay Icon Pack</h2>
+          <p class="lead">The phone app gets a rotary dial. The clock gets little bells. Your home screen gets a lot less flat.</p>
+          <p>There are more than 12,000 icons in the pack, plus 30 wallpapers made to sit behind them. If one of your apps is missing, pick it on the Requests screen and the pack writes the email to us for you.</p>
+          <p>It works offline, with no ads and no internet permission.</p>
+          <a class="button" href="https://play.google.com/store/apps/details?id=com.appdexon.clayiconpack" target="_blank" rel="noopener">Get Clay Icon Pack on Google Play</a>
+          <p class="small">Paid app. You need a launcher that supports icon packs, such as Nova, Lawnchair, Niagara, Smart Launcher, Action, Hyperion or Microsoft Launcher.</p>
+        </div>
+        <div class="clay-preview">
+          <div id="clay-screen" class="clay-screen dark-labels" role="img" aria-label="Example home screen using Clay icons">
+            <img class="wallpaper" src="assets/walls/clouds.webp" alt="" width="756" height="1344" loading="lazy">
+            <ul>
+              <li><img src="assets/clay/maps.webp" alt="" width="208" height="208" loading="lazy">Maps</li>
+              <li><img src="assets/clay/calendar.webp" alt="" width="208" height="208" loading="lazy">Calendar</li>
+              <li><img src="assets/clay/photos.webp" alt="" width="208" height="208" loading="lazy">Photos</li>
+              <li><img src="assets/clay/weather.webp" alt="" width="208" height="208" loading="lazy">Weather</li>
+              <li><img src="assets/clay/spotify.webp" alt="" width="208" height="208" loading="lazy">Spotify</li>
+              <li><img src="assets/clay/keep.webp" alt="" width="208" height="208" loading="lazy">Keep</li>
+              <li><img src="assets/clay/camera.webp" alt="" width="208" height="208" loading="lazy">Camera</li>
+              <li><img src="assets/clay/clock.webp" alt="" width="208" height="208" loading="lazy">Clock</li>
+              <li><img src="assets/clay/phone.webp" alt="" width="208" height="208" loading="lazy">Phone</li>
+              <li><img src="assets/clay/messages.webp" alt="" width="208" height="208" loading="lazy">Messages</li>
+              <li><img src="assets/clay/chrome.webp" alt="" width="208" height="208" loading="lazy">Chrome</li>
+              <li><img src="assets/clay/settings.webp" alt="" width="208" height="208" loading="lazy">Settings</li>
+            </ul>
+          </div>
+          <div id="wallpaper-picker" class="wallpaper-picker" role="group" aria-label="Wallpaper">
+            <button type="button" data-wall="clouds" data-labels="dark" aria-pressed="true"><img src="assets/walls/clouds-thumb.webp" alt="Clouds" width="108" height="192"></button>
+            <button type="button" data-wall="bear" data-labels="light" aria-pressed="false"><img src="assets/walls/bear-thumb.webp" alt="Bear fishing from the moon" width="108" height="192"></button>
+            <button type="button" data-wall="cat" data-labels="dark" aria-pressed="false"><img src="assets/walls/cat-thumb.webp" alt="Peeking cat" width="108" height="192"></button>
+            <button type="button" data-wall="duck" data-labels="dark" aria-pressed="false"><img src="assets/walls/duck-thumb.webp" alt="Rubber duck" width="108" height="192"></button>
+            <button type="button" data-wall="door" data-labels="dark" aria-pressed="false"><img src="assets/walls/door-thumb.webp" alt="Turquoise door" width="108" height="192"></button>
+          </div>
+        </div>
+      </div>
+      <div class="icon-wall" role="img" aria-label="A sample of icons from the pack">
+        <div class="icon-row" style="--n:0">
+          <img src="assets/clay/whatsapp.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/vlc.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/calculator.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/duolingo.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/google.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/airbnb.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/wallet.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/x.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/reddit.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/contacts.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/files.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/strava.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/discord.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/playgames.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/notion.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/tasks.webp" alt="" width="208" height="208" loading="lazy">
+        </div>
+        <div class="icon-row" style="--n:1">
+          <img src="assets/clay/telegram.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/pinterest.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/anki.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/youtube.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/clock.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/starbucks.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/translate.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/twitch.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/keep.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/brave.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/phone.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/roblox.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/audible.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/outlook.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/claude.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/shazam.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/snapchat.webp" alt="" width="208" height="208" loading="lazy">
+        </div>
+        <div class="icon-row" style="--n:2">
+          <img src="assets/clay/figma.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/camera.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/firefox.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/dotalarm.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/gmail.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/soundcloud.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/settings.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/steam.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/maps.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/voice.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/messages.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/todoist.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/netflix.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/weather.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/linkedin.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/calendar.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/chatgpt.webp" alt="" width="208" height="208" loading="lazy">
+          <img src="assets/clay/tiktok.webp" alt="" width="208" height="208" loading="lazy">
+        </div>
+      </div>
+      <p class="wrap small trademark">App names and logos belong to their owners, who aren't affiliated with App Dexon.</p>
+    </section>
+
+    <section id="more" class="more" aria-labelledby="more-title">
+      <div class="wrap">
+        <h2 id="more-title">Also from us</h2>
+        <article class="rush">
+          <div>
+            <img src="assets/apps/doodlerush.png" alt="" width="72" height="72" loading="lazy">
+            <h3>Doodle Rush</h3>
+            <p>You start with one stickman. One gate adds 22, the other triples your crowd, and which is better depends on how many you've got. 200 levels, with a giant every five.</p>
+            <!-- When the listing is live, replace this line with a link to
+                 https://play.google.com/store/apps/details?id=com.appdexon.doodlerush -->
+            <p class="soon">Coming soon</p>
+          </div>
+          <ul>
+            <li><img src="assets/shots/dr-gates.jpg" alt="Choosing between a +22 gate and a ×3 gate" width="540" height="960" loading="lazy"></li>
+            <li><img src="assets/shots/dr-battle.jpg" alt="Two stickman crowds meeting on the road" width="540" height="960" loading="lazy"></li>
+            <li><img src="assets/shots/dr-giant.jpg" alt="A crowd of 119 runners facing a giant" width="540" height="960" loading="lazy"></li>
+          </ul>
+        </article>
+        <article class="alarm">
+          <img src="assets/apps/alarmdot.png" alt="" width="72" height="72" loading="lazy">
+          <h3>Dot Alarm</h3>
+          <p>An alarm clock with nothing on screen you don't need. Setting one takes a couple of taps.</p>
+          <a href="https://play.google.com/store/apps/details?id=com.appdexon.alarmdot" target="_blank" rel="noopener">Dot Alarm on Google Play</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Found a bug? Have an idea?</h2>
+        <p>Tell us which app it's about and your Android version.</p>
+        <a href="mailto:appdexonofficial@gmail.com">appdexonofficial<wbr>@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>&copy; 2026 App Dexon</span>
+      <nav aria-label="Footer">
+        <a href="https://play.google.com/store/apps/dev?id=7089531310322825115" target="_blank" rel="noopener">All apps on Google Play</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

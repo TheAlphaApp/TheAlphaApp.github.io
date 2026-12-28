@@ -3,19 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>App Dexon: Merge Escape, Clay Icon Pack and more for Android</title>
-  <meta name="description" content="App Dexon is an independent Android studio. Play a few levels of Merge Escape in your browser and see Clay Icon Pack, 12,000+ clay icons for your home screen.">
+  <title>App Dexon | Android games and apps</title>
+  <meta name="description" content="Play Merge Escape, preview Clay Icon Pack and explore Doodle Rush and Dot Alarm. Get all four App Dexon apps on Google Play.">
   <meta name="theme-color" content="#04091C">
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/icon-180.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="App Dexon">
-  <meta property="og:description" content="Merge Escape, Clay Icon Pack and more for Android.">
+  <meta property="og:description" content="Merge Escape, Clay Icon Pack, Doodle Rush and Dot Alarm for Android.">
   <meta property="og:image" content="https://thealphaapp.github.io/assets/og.png">
   <meta property="og:url" content="https://thealphaapp.github.io/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="styles.css">
+  <script src="previews.js" defer></script>
   <script src="merge-escape.js" defer></script>
 </head>
 <body>
@@ -24,40 +25,33 @@
     <div class="wrap">
       <a class="logo" href="./"><img src="assets/logo-on-dark.svg" alt="App Dexon" width="172" height="26"></a>
       <nav aria-label="Main">
-        <a href="#merge-escape">Merge Escape</a>
-        <a href="#clay">Clay Icon Pack</a>
-        <a class="wide-only" href="#more">More apps</a>
-        <a class="wide-only" href="#contact">Contact</a>
+        <a href="#apps">Apps</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
+
     <section class="intro" aria-labelledby="intro-title">
       <div class="wrap">
-        <h1 id="intro-title">A puzzle to get stuck on. <br>Icons to make your phone yours.</h1>
-        <p>App Dexon is an independent studio making games and apps for Android. These two are out now.</p>
-      </div>
-      <div class="slash">
-        <a class="slash-side slash-game" href="#merge-escape" aria-label="Merge Escape, a sliding number puzzle">
-          <span class="poster-board" aria-hidden="true">
-            <i></i><i></i><i class="p2">4</i><i></i><i></i>
-            <i></i><i class="p1">2</i><i class="w"></i><i class="p3">8</i><i></i>
-            <i class="l"></i><i class="l"></i><i class="l"></i><i class="l p4">16</i><i class="l"></i>
-            <i class="w"></i><i></i><i class="p1">2</i><i></i><i class="w"></i>
-          </span>
-        </a>
-        <a class="slash-side slash-clay" href="#clay" aria-label="Clay Icon Pack, 3D clay icons">
-          <img class="c-phone" src="assets/clay/phone-512.webp" alt="" width="512" height="512">
-          <img class="c-clock" src="assets/clay/clock-512.webp" alt="" width="512" height="512">
-          <img class="c-camera" src="assets/clay/camera-512.webp" alt="" width="512" height="512">
-        </a>
-      </div>
-      <div class="wrap slash-names">
-        <p><a href="#merge-escape">Merge Escape</a> Number puzzle. Free, with ads.</p>
-        <p><a href="#clay">Clay Icon Pack</a> 12,000+ icons and 30 wallpapers.</p>
+        <div class="pitch">
+          <h1 id="intro-title">Games &amp; apps<br>for Android<span>.</span></h1>
+          <p>Play a puzzle, race a crowd or try a new look for your home screen.</p>
+          <a class="button" href="https://play.google.com/store/apps/dev?id=7089531310322825115" target="_blank" rel="noopener">Find us on Google Play</a>
+        </div>
+        <div class="showcase">
+          <a href="#merge-escape"><img src="assets/shots/me-level2.jpg" alt="Play Merge Escape" width="540" height="960"></a>
+          <a href="#clay" aria-label="Explore Clay Icon Pack"><span><img src="assets/clay/maps.webp" alt=""><img src="assets/clay/calendar.webp" alt=""><img src="assets/clay/photos.webp" alt=""><img src="assets/clay/weather.webp" alt=""><img src="assets/clay/spotify.webp" alt=""><img src="assets/clay/keep.webp" alt=""><img src="assets/clay/camera.webp" alt=""><img src="assets/clay/clock.webp" alt=""><img src="assets/clay/phone.webp" alt=""><img src="assets/clay/messages.webp" alt=""><img src="assets/clay/chrome.webp" alt=""><img src="assets/clay/settings.webp" alt=""></span></a>
+        </div>
       </div>
     </section>
+    <nav class="directory wrap" id="apps" aria-label="Explore our apps"><a href="#merge-escape"><img src="assets/apps/mergeescape.png" width="72" height="72" alt=""><span>Merge Escape<small>Number puzzle</small></span></a>
+<a href="#clay"><img src="assets/apps/clayiconpack.png" width="72" height="72" alt=""><span>Clay Icon Pack<small>Personalization</small></span></a>
+<a href="#doodle-rush"><img src="assets/apps/doodlerush.png" width="72" height="72" alt=""><span>Doodle Rush<small>Crowd runner</small></span></a>
+<a href="#dot-alarm"><img src="assets/apps/alarmdot.png" width="72" height="72" alt=""><span>Dot Alarm<small>Alarm clock</small></span></a>
+</nav>
 
     <section id="merge-escape" class="merge" aria-labelledby="merge-title">
       <div id="board-demo" class="board-demo">
@@ -92,12 +86,11 @@
       <div class="merge-copy">
         <img src="assets/apps/mergeescape.png" alt="" width="72" height="72">
         <h2 id="merge-title">Merge Escape</h2>
-        <p class="lead">Go on, try it. That's the real board, with five levels straight from the game.</p>
-        <p>Drag a tile and it slides until something stops it. Two equal tiles merge into one. Get everything down to a single number, then send it out through the exit on the right.</p>
-        <p>Level 2 takes three moves. Level 23 takes eleven.</p>
-        <p>The full game has 1,000 hand-picked levels, with undo, hints and more themes than the ones here.</p>
-        <a class="button" href="https://play.google.com/store/apps/details?id=com.appdexon.mergeescape" target="_blank" rel="noopener">Get Merge Escape on Google Play</a>
-        <p class="small">Free with ads. Rated 3+. Android 8.0 or newer.</p>
+        <p class="lead">Three moves to get an 8 out of the maze. Can you spot the first one?</p>
+        <p>Drag a tile until it hits a wall or another tile. Matching numbers merge. Slide the last tile through the yellow exit on the right.</p>
+        <p>Try five levels here, then take on 1,000 hand-picked puzzles in the app.</p>
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.appdexon.mergeescape" aria-label="Get Merge Escape on Google Play" target="_blank" rel="noopener">Get it on Google Play</a>
+        <p class="small">Free with ads</p>
       </div>
     </section>
 
@@ -107,10 +100,9 @@
           <img src="assets/apps/clayiconpack.png" alt="" width="72" height="72">
           <h2 id="clay-title">Clay Icon Pack</h2>
           <p class="lead">The phone app gets a rotary dial. The clock gets little bells. Your home screen gets a lot less flat.</p>
-          <p>There are more than 12,000 icons in the pack, plus 30 wallpapers made to sit behind them. If one of your apps is missing, pick it on the Requests screen and the pack writes the email to us for you.</p>
-          <p>It works offline, with no ads and no internet permission.</p>
-          <a class="button" href="https://play.google.com/store/apps/details?id=com.appdexon.clayiconpack" target="_blank" rel="noopener">Get Clay Icon Pack on Google Play</a>
-          <p class="small">Paid app. You need a launcher that supports icon packs, such as Nova, Lawnchair, Niagara, Smart Launcher, Action, Hyperion or Microsoft Launcher.</p>
+          <p>Switch wallpapers to see how the icons look together. The pack includes over 12,000 icons and 30 wallpapers, all available offline.</p>
+          <a class="button" href="https://play.google.com/store/apps/details?id=com.appdexon.clayiconpack" aria-label="Get Clay Icon Pack on Google Play" target="_blank" rel="noopener">Get it on Google Play</a>
+          <p class="small">Paid app. Requires a compatible launcher such as Nova, Lawnchair or Niagara.</p>
         </div>
         <div class="clay-preview">
           <div id="clay-screen" class="clay-screen dark-labels" role="img" aria-label="Example home screen using Clay icons">
@@ -201,30 +193,51 @@
       <p class="wrap small trademark">App names and logos belong to their owners, who aren't affiliated with App Dexon.</p>
     </section>
 
-    <section id="more" class="more" aria-labelledby="more-title">
-      <div class="wrap">
-        <h2 id="more-title">Also from us</h2>
-        <article class="rush">
-          <div>
-            <img src="assets/apps/doodlerush.png" alt="" width="72" height="72" loading="lazy">
-            <h3>Doodle Rush</h3>
-            <p>You start with one stickman. One gate adds 22, the other triples your crowd, and which is better depends on how many you've got. 200 levels, with a giant every five.</p>
-            <!-- When the listing is live, replace this line with a link to
-                 https://play.google.com/store/apps/details?id=com.appdexon.doodlerush -->
-            <p class="soon">Coming soon</p>
+
+    <section id="doodle-rush" class="runner" aria-labelledby="rush-title">
+      <div class="wrap pair">
+        <div class="copy">
+          <img src="assets/apps/doodlerush.png" width="72" height="72" alt="">
+          <h2 id="rush-title">Doodle Rush</h2>
+          <p class="lead">You have 14 runners. Which gate gets more of them to the finish?</p>
+          <div class="gates" role="group" aria-label="Choose a gate">
+            <button data-count="36">+22</button><button data-count="42">×3</button>
           </div>
-          <ul>
-            <li><img src="assets/shots/dr-gates.jpg" alt="Choosing between a +22 gate and a ×3 gate" width="540" height="960" loading="lazy"></li>
-            <li><img src="assets/shots/dr-battle.jpg" alt="Two stickman crowds meeting on the road" width="540" height="960" loading="lazy"></li>
-            <li><img src="assets/shots/dr-giant.jpg" alt="A crowd of 119 runners facing a giant" width="540" height="960" loading="lazy"></li>
-          </ul>
-        </article>
-        <article class="alarm">
-          <img src="assets/apps/alarmdot.png" alt="" width="72" height="72" loading="lazy">
-          <h3>Dot Alarm</h3>
-          <p>An alarm clock with nothing on screen you don't need. Setting one takes a couple of taps.</p>
-          <a href="https://play.google.com/store/apps/details?id=com.appdexon.alarmdot" target="_blank" rel="noopener">Dot Alarm on Google Play</a>
-        </article>
+          <p id="answer" aria-live="polite">Pick a gate to see your crowd size.</p>
+          <p>Steer past spikes, take on rival crowds and face a giant every five levels in this hand-drawn runner.</p>
+          <a class="button" href="https://play.google.com/store/apps/details?id=com.appdexon.doodlerush" aria-label="Get Doodle Rush on Google Play" target="_blank" rel="noopener">Get it on Google Play</a>
+        </div>
+        <figure class="course">
+          <img width="540" height="960" src="assets/shots/dr-gates.jpg" alt="Fourteen runners approach two gates in level 104" loading="lazy">
+          <img width="540" height="960" src="assets/shots/dr-giant.jpg" alt="A crowd faces a giant" loading="lazy">
+        </figure>
+      </div>
+    </section>
+    <section id="dot-alarm" class="alarm" aria-labelledby="alarm-title">
+      <div class="wrap pair">
+        <div class="copy">
+          <img src="assets/apps/alarmdot.png" width="72" height="72" alt="">
+          <h2 id="alarm-title">Dot Alarm</h2>
+          <p class="lead">Up early on weekdays? Let Saturday start a little later.</p>
+          <p>Pick a time, choose the days and give each alarm a name. The countdown shows how much sleep you can still get.</p>
+          <a class="button" href="https://play.google.com/store/apps/details?id=com.appdexon.alarmdot" aria-label="Get Dot Alarm on Google Play" target="_blank" rel="noopener">Get it on Google Play</a>
+          <p class="small">Works offline. No ads or tracking.</p>
+        </div>
+        <div class="clock">
+          <div class="digits" aria-hidden="true"></div>
+          <p id="next" aria-live="polite"></p>
+          <button role="switch" aria-checked="true" data-time="07:00"><strong>07:00</strong> Weekdays</button>
+          <button role="switch" aria-checked="true" data-time="09:30"><strong>09:30</strong> Weekends</button>
+          <p class="small">Try the switches. This preview won’t set an alarm.</p>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="wrap pair about" aria-labelledby="about-title">
+      <h2 id="about-title">About App&nbsp;Dexon</h2>
+      <div>
+        <p class="lead">We’re an independent Android studio making games for short breaks and apps for everyday routines.</p>
+        <p>Some of our favorite details are small. You can undo a move in Merge Escape, request a missing icon in Clay, or check your next alarm before you turn out the light.</p>
+        <a href="https://play.google.com/store/apps/dev?id=7089531310322825115">Explore all four apps on Google Play ↗</a>
       </div>
     </section>
 

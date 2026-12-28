@@ -19,15 +19,16 @@
   <script src="previews.js" defer></script>
   <script src="merge-escape.js" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <div class="wrap">
-      <a class="logo" href="./"><img src="assets/logo-on-dark.svg" alt="App Dexon" width="172" height="26"></a>
+      <a class="logo" href="#top"><img src="assets/logo-on-dark.svg" alt="App Dexon" width="172" height="26"></a>
       <nav aria-label="Main">
-        <a href="#apps">Apps</a>
+        <a href="#apps">Our apps</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
+        <a class="store-nav" href="https://play.google.com/store/apps/dev?id=7089531310322825115" target="_blank" rel="noopener">Google Play <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
@@ -38,8 +39,9 @@
       <div class="wrap">
         <div class="pitch">
           <h1 id="intro-title">Games &amp; apps<br>for Android<span>.</span></h1>
-          <p>Play a puzzle, race a crowd or try a new look for your home screen.</p>
-          <a class="button" href="https://play.google.com/store/apps/dev?id=7089531310322825115" target="_blank" rel="noopener">Find us on Google Play</a>
+          <p>Try a puzzle, pick a wallpaper or explore our latest Android releases.</p>
+          <a class="button" href="https://play.google.com/store/apps/dev?id=7089531310322825115" target="_blank" rel="noopener">View on Google Play</a>
+          <a class="explore" href="#apps">Explore apps <span aria-hidden="true">↓</span></a>
         </div>
         <div class="showcase">
           <a href="#merge-escape"><img src="assets/shots/me-level2.jpg" alt="Play Merge Escape" width="540" height="960"></a>
@@ -53,7 +55,7 @@
 <a href="#dot-alarm"><img src="assets/apps/alarmdot.png" width="72" height="72" alt=""><span>Dot Alarm<small>Alarm clock</small></span></a>
 </nav>
 
-    <section id="merge-escape" class="merge" aria-labelledby="merge-title">
+    <section id="merge-escape" class="merge wrap pair" aria-labelledby="merge-title">
       <div id="board-demo" class="board-demo">
         <noscript><img src="assets/shots/me-level2.jpg" alt="Level 2 of Merge Escape" width="540" height="960"></noscript>
         <div class="board-live">
@@ -84,10 +86,10 @@
       </div>
 
       <div class="merge-copy">
-        <img src="assets/apps/mergeescape.png" alt="" width="72" height="72">
-        <h2 id="merge-title">Merge Escape</h2>
-        <p class="lead">Three moves to get an 8 out of the maze. Can you spot the first one?</p>
-        <p>Drag a tile until it hits a wall or another tile. Matching numbers merge. Slide the last tile through the yellow exit on the right.</p>
+        <div class="category"><img src="assets/apps/mergeescape.png" alt="" width="72" height="72"><span>Puzzle game</span></div>
+          <h2 id="merge-title">Merge Escape</h2>
+        <p class="lead">Can you get the 8 out in three moves?</p>
+        <p>Swipe a tile or use the arrow keys. Match equal numbers to merge them, then slide the last tile through the exit on the right.</p>
         <p>Try five levels here, then take on 1,000 hand-picked puzzles in the app.</p>
         <a class="button" href="https://play.google.com/store/apps/details?id=com.appdexon.mergeescape" aria-label="Get Merge Escape on Google Play" target="_blank" rel="noopener">Get it on Google Play</a>
         <p class="small">Free with ads</p>
@@ -95,11 +97,11 @@
     </section>
 
     <section id="clay" class="clay" aria-labelledby="clay-title">
-      <div class="wrap clay-top">
+      <div class="wrap clay-top pair">
         <div class="clay-copy">
-          <img src="assets/apps/clayiconpack.png" alt="" width="72" height="72">
+          <div class="category"><img src="assets/apps/clayiconpack.png" alt="" width="72" height="72"><span>Personalization</span></div>
           <h2 id="clay-title">Clay Icon Pack</h2>
-          <p class="lead">The phone app gets a rotary dial. The clock gets little bells. Your home screen gets a lot less flat.</p>
+          <p class="lead">Give your home screen the soft, rounded look of handmade clay.</p>
           <p>Switch wallpapers to see how the icons look together. The pack includes over 12,000 icons and 30 wallpapers, all available offline.</p>
           <a class="button" href="https://play.google.com/store/apps/details?id=com.appdexon.clayiconpack" aria-label="Get Clay Icon Pack on Google Play" target="_blank" rel="noopener">Get it on Google Play</a>
           <p class="small">Paid app. Requires a compatible launcher such as Nova, Lawnchair or Niagara.</p>
@@ -197,9 +199,9 @@
     <section id="doodle-rush" class="runner" aria-labelledby="rush-title">
       <div class="wrap pair">
         <div class="copy">
-          <img src="assets/apps/doodlerush.png" width="72" height="72" alt="">
+          <div class="category"><img src="assets/apps/doodlerush.png" width="72" height="72" alt=""><span>Arcade game</span></div>
           <h2 id="rush-title">Doodle Rush</h2>
-          <p class="lead">You have 14 runners. Which gate gets more of them to the finish?</p>
+          <p class="lead">You have 14 runners. Which gate gives you the bigger crowd?</p>
           <div class="gates" role="group" aria-label="Choose a gate">
             <button data-count="36">+22</button><button data-count="42">×3</button>
           </div>
@@ -216,7 +218,7 @@
     <section id="dot-alarm" class="alarm" aria-labelledby="alarm-title">
       <div class="wrap pair">
         <div class="copy">
-          <img src="assets/apps/alarmdot.png" width="72" height="72" alt="">
+          <div class="category"><img src="assets/apps/alarmdot.png" width="72" height="72" alt=""><span>Utilities</span></div>
           <h2 id="alarm-title">Dot Alarm</h2>
           <p class="lead">Up early on weekdays? Let Saturday start a little later.</p>
           <p>Pick a time, choose the days and give each alarm a name. The countdown shows how much sleep you can still get.</p>
@@ -233,7 +235,7 @@
       </div>
     </section>
     <section id="about" class="wrap pair about" aria-labelledby="about-title">
-      <h2 id="about-title">About App&nbsp;Dexon</h2>
+      <h2 id="about-title">About <br>App&nbsp;Dexon</h2>
       <div>
         <p class="lead">App Dexon is an independent studio developing games and apps for Android.</p>
         <p>We design games that are easy to learn and fun to revisit, and apps that make everyday tasks simpler. Across everything we build, we focus on intuitive design, reliable performance and thoughtful details.</p>
@@ -243,9 +245,9 @@
 
     <section id="contact" class="contact" aria-labelledby="contact-title">
       <div class="wrap">
-        <h2 id="contact-title">Found a bug? Have an idea?</h2>
-        <p>Tell us which app it's about and your Android version.</p>
-        <a href="mailto:appdexonofficial@gmail.com">appdexonofficial<wbr>@gmail.com</a>
+        <h2 id="contact-title">Get in touch</h2>
+        <p>For support, include the app name and your Android version.</p>
+        <a href="mailto:appdexonofficial@gmail.com">appdexonofficial<wbr>@gmail.com <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
@@ -256,7 +258,7 @@
       <nav aria-label="Footer">
         <a href="https://play.google.com/store/apps/dev?id=7089531310322825115" target="_blank" rel="noopener">All apps on Google Play</a>
         <a href="privacy.html">Privacy policy</a>
-        <a href="app-ads.txt">app-ads.txt</a>
+        <a href="#top">Back to top ↑</a>
       </nav>
     </div>
   </footer>

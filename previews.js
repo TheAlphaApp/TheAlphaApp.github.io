@@ -55,3 +55,22 @@ for (const button of switches) {
 }
 updatePreview();
 setInterval(updatePreview, 30000);
+
+// Keep the navigation aligned with the section below the sticky header.
+const header = document.querySelector('.masthead');
+const links = [...header.querySelectorAll('nav a[href^="#"]')];
+const sections = links.map(link => document.querySelector(link.hash));
+let active = -1;
+function updateNavigation() {
+  const marker = header.offsetHeight + window.innerHeight * 0.25;
+  const index = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2
+    ? sections.length - 1
+    : sections.findLastIndex(section => section.getBoundingClientRect().top <= marker);
+  if (index === active) return;
+  links[active]?.removeAttribute('aria-current');
+  links[index]?.setAttribute('aria-current', 'location');
+  active = index;
+}
+window.addEventListener('scroll', updateNavigation, {passive:true});
+window.addEventListener('resize', updateNavigation);
+updateNavigation();

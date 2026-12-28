@@ -231,10 +231,24 @@
   const screen = document.getElementById('clay-screen');
   if (!screen) return;
   const picker = document.getElementById('wallpaper-picker');
-  picker.addEventListener('click', (e) => {
+  let selection = 0;
+  picker.addEventListener('click', async (e) => {
     const button = e.target.closest('button');
     if (!button) return;
-    screen.querySelector('.wallpaper').src = `assets/walls/${button.dataset.wall}.webp`;
+    const id = ++selection;
+    const current = screen.querySelector('.wallpaper');
+    const next = current.cloneNode();
+    next.loading = 'eager';
+    next.src = `assets/walls/${button.dataset.wall}.webp`;
+    try { await next.decode(); } catch { return; }
+    if (selection !== id || current.src === next.src) return;
+    current.replaceWith(next);
+    if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      current.className = 'wallpaper outgoing';
+      next.after(current);
+      current.animate([{opacity:1},{opacity:0}], {duration:220,fill:'forwards'})
+        .finished.then(() => current.remove());
+    }
     screen.classList.toggle('dark-labels', button.dataset.labels === 'dark');
     picker.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b === button));
   });
